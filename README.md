@@ -160,6 +160,7 @@ Official integrations are maintained by companies building production ready MCP 
 - **[InstantDB](https://github.com/instantdb/instant/tree/main/client/packages/mcp)** - Create, manage, and update applications on InstantDB, the modern Firebase.
 - **[Inspektor Gadget MCP server](https://github.com/inspektor-gadget/ig-mcp-server)** - Debug your Container and Kubernetes workloads with an AI interface powered by eBPF.
 - **[Integration App](https://github.com/integration-app/mcp-server)** - Interact with any other SaaS applications on behalf of your customers.
+- **[InternationalCall.co](https://github.com/founden-bot/internationalcall-mcp)** - Hosted remote MCP server (`https://internationalcall.co/api/mcp`, no auth) for international dialing rules, live browser-calling rates across 200+ countries, and 1,734 verified overseas phone numbers for banks, tax offices and agencies in 113 countries.
 - **[IP2Location.io](https://github.com/ip2location/mcp-ip2location-io)** - IP2Location.io API integration to retrieve the geolocation information for an IP address.
 - **[IPLocate](https://github.com/iplocate/mcp-server-iplocate)** - Look up IP address geolocation, network information, detect proxies and VPNs, and find abuse contact details using IPLocate.io
 - **[ilert](https://github.com/iLert/mcp-ilert)** - Interact with [ilert](https://ilert.com) through natural language.
