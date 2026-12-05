@@ -292,6 +292,7 @@ Official integrations are maintained by companies building production ready MCP 
 
 ## Community Servers
 
+- **[Yap MCP](https://github.com/founden-bot/yap-mcp)** - Local offline speech-to-text MCP server using NVIDIA Parakeet TDT 0.6B v3 (25 languages, zero audio upload, ~10x real-time on CPU) with optional read-only dictation history search.
 A growing set of community-developed and maintained servers demonstrates various applications of MCP across different domains.
 
 - **[AllInOneMCP](https://github.com/particlefuture/MCPDiscovery) - MCP of MCPs. A central hub for MCP servers. Helps you discover available MCP servers and learn how to install and use them. REMOTE! Use the url [https://mcp.pfvc.io/mcp/](https://mcp.pfvc.io/mcp/) to add the server. **Remember the final backslash\*\*.
