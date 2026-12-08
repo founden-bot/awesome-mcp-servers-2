@@ -550,6 +550,7 @@ A growing set of community-developed and maintained servers demonstrates various
 - **[XcodeBuildMCP](https://github.com/cameroncooke/xcodebuildmcp)** -  Popular MCP server that enables AI agents to scaffold, build, run and test iOS, macOS, visionOS and watchOS apps or simulators and wired and wireless devices. It has powerful UI-automation capabilities like controlling the simulator, capturing run-time logs, as well as taking screenshots and viewing the accessibility hierarchy.
 - **[xcsimctl](https://github.com/nzrsky/simctl-mcp-server)** - 🍎 Manage Xcode simulators.
 - **[xctools](https://github.com/nzrsky/xctools-mcp-server)** - 🍎 MCP server for Xcode's xctrace, xcrun, xcodebuild.
+- **[YapCam Teleprompter](https://github.com/founden-bot/yapcam-chatgpt-app)** - Public remote MCP server (`https://yapcam.cc/api/mcp`, zero auth) for speaking duration estimates across camera speeds, breath-paced teleprompter formatting, SRT/VTT/YouTube transcript cleanup, and private 30-day links straight to YapCam's voice-following web, iPhone, and iPad teleprompter.
 - **[YouTube](https://github.com/anaisbetts/mcp-youtube)** - Fetch YouTube subtitles
 - **[Yuga Planner](https://github.com/blackopsrepl/yuga-planner)** - AI Task schedule planning with LLamaIndex and Timefold: breaks down a task description and schedules it around an existing calendar
 
