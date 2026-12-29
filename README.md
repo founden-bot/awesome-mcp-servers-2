@@ -24,6 +24,7 @@
 
 These servers aim to demonstrate MCP features and the TypeScript and Python SDKs.
 
+- [Almighty 3D](https://almighty.you/api/mcp) - Remote HTTP MCP server for generating rigged, animated 3D game characters, VRM avatars, and printable miniatures (GLB, FBX, VRM, STL).
 - **[Everything](https://github.com/modelcontextprotocol/servers/blob/main/src/everything)** - Reference / test server with prompts, resources, and tools
 - **[Fetch](https://github.com/modelcontextprotocol/servers/tree/main/src/fetch)** - Web content fetching and conversion for efficient LLM usage
 - **[Filesystem](https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem)** - Secure file operations with configurable access controls
